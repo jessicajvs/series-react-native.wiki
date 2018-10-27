@@ -1,6 +1,6 @@
 Welcome to the series-react-native wiki!
 
-# **Gerar Chave APK **
+# Gerar Chave APK
 **Fonte:** https://facebook.github.io/react-native/docs/signed-apk-android.html
 
 ### - Generating a signing key
