@@ -19,9 +19,11 @@ Run with --stacktrace option to get the stack trace. Run with --info or --debug 
 ## SOLUÇÃO:
 
 [Getting Started - React Native - Facebook](https://facebook.github.io/react-native/docs/getting-started.html)
+
         // Criar váriaveis de ambiente: $ANDROID_HOME, $JAVA_HOME (IMPORTANTE: não criar como root)
 	//Ir até a pasta do usuário logado no PC e ir até a pasta sdk do Android:
 	# cd /Users/grupoflora/Library/Android/sdk/
+
 	//Dentro da pasta sdk criar o arquivo a seguir:
 	# nano .bash_profile
 	//Com o código:
