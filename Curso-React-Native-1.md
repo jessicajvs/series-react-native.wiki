@@ -1,4 +1,4 @@
-Seção 2: ES6 (ECMAScript-javascript modules system) (versão mais recente do js)
+        Seção 2: ES6 (ECMAScript-javascript modules system) (versão mais recente do js)
 	Tipos de Módulos:
 	- AMD (definição de módulo assincrono)
 		Sintax:
